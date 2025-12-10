@@ -14,6 +14,15 @@
 
 Play the 2048 from Google Play: [https://play.google.com/store/apps/details?id=com.app.slidesum](https://play.google.com/store/apps/details?id=com.app.slidesum)
 
+## Technology Stack
+
+- **Android-App**:
+  - **Android (Kotlin)** – Native Android development using Kotlin and XML  
+  - **XML** – XML for designing for clean layouts  
+  - **MVP** – Ensures a scalable, maintainable, and test-friendly codebase  
+  - **Material Design** – Follows Google’s UI/UX guidelines for intuitive design  
+  - **Animations** – Enhances user experience with meaningful transitions and effects
+  - **Navigation-Graph** – Navavigation between Fragments in Single Activity based App
 
 ## Screenshots  
 
