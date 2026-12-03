@@ -28,12 +28,12 @@ Play the 2048 from Google Play: [https://play.google.com/store/apps/details?id=c
 
 <table>
   <tr>
-    <td align="center"><img src="2048%20game%20ss/1.png" width="250"/></td>
-    <td align="center"><img src="2048%20game%20ss/2.png" width="250"/></td>
-    <td align="center"><img src="2048%20game%20ss/3.png" width="250"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_01.webp" width="250" alt="2048 Google Play screenshot 1"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_02.webp" width="250" alt="2048 Google Play screenshot 2"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_03.webp" width="250" alt="2048 Google Play screenshot 3"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="2048%20game%20ss/4.png" width="250"/></td>
-    <td align="center"><img src="2048%20game%20ss/5.png" width="250"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_04.webp" width="250" alt="2048 Google Play screenshot 4"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_05.webp" width="250" alt="2048 Google Play screenshot 5"/></td>
   </tr>
 </table>
