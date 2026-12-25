@@ -1,4 +1,6 @@
-# 2048 : Slide, Merge & Master
+# 2048: Daily & Classic Puzzle
+
+Slide and merge number tiles on four board sizes. The game plays offline and saves every board.
 
 <p align="center">
   <img src="assets/play-store/feature_graphic.webp" width="760" alt="2048 Feature Graphic"/>
@@ -24,7 +26,7 @@ Play 2048 on Google Play: [https://play.google.com/store/apps/details?id=com.app
   - **MVP + Repository Architecture** – Decouples pure-Kotlin game logic (`Board2048`) from Compose UI for fast unit testing and clean state persistence
   - **Navigation Compose** – Single-activity navigation across Home, Gameplay, Theme Studio, Statistics, Settings, and Guide
   - **Procedural Audio & Haptics** – Low-latency synthesized sound effects and tactile merge feedback
-  - **Google AdMob** – Theme-adaptive Native Banner (`NativeAdView`), Adaptive Banner fallback, Interstitial, and Rewarded ads
+  - **Google AdMob** – Compact native image and video ads in the colours of each game theme, adaptive banner fallback, interstitial, and optional rewarded ads
   - **Firebase Suite** – Remote Config for live ad-frequency rules, Analytics gameplay telemetry, and Crashlytics crash reporting
   - **Testing & Code Quality** – JUnit 4 unit tests, Roborazzi + Robolectric Compose screenshot tests, Compose UI instrumented tests, LeakCanary, StrictMode, and Android Lint
 
