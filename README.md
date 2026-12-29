@@ -34,13 +34,13 @@ Play 2048 on Google Play: [https://play.google.com/store/apps/details?id=com.app
 
 <table>
   <tr>
-    <td align="center"><img src="assets/play-store/screenshot_01.webp" width="250" alt="2048 Gameplay"/></td>
-    <td align="center"><img src="assets/play-store/screenshot_02.webp" width="250" alt="2048 Four Grid Sizes"/></td>
-    <td align="center"><img src="assets/play-store/screenshot_03.webp" width="250" alt="2048 Undo and Hammer Power-Ups"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_01.webp" width="250" alt="2048 Pastel Theme Gameplay"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_02.webp" width="250" alt="2048 Offline Play in Blue Ocean Theme"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_03.webp" width="250" alt="2048 Daily Challenge"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/play-store/screenshot_04.webp" width="250" alt="2048 11 Studio Themes"/></td>
-    <td align="center"><img src="assets/play-store/screenshot_05.webp" width="250" alt="2048 Daily Challenge and 2m Rush"/></td>
-    <td align="center"><img src="assets/play-store/screenshot_06.webp" width="250" alt="2048 Strategy and Statistics"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_04.webp" width="250" alt="2048 2m Rush Mode"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_05.webp" width="250" alt="2048 11 Studio Themes"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_06.webp" width="250" alt="2048 Home Screen and Saved Boards"/></td>
   </tr>
 </table>
